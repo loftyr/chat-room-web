@@ -32,7 +32,7 @@ export default function ChatRoom({ id }: Props) {
       })
       .finally(() => {
         const ws = new WebSocket(
-          "ws://author-jewellery-responded-affairs.trycloudflare.com/cable",
+          "wss://author-jewellery-responded-affairs.trycloudflare.com/cable",
         );
         wsRef.current = ws;
 
